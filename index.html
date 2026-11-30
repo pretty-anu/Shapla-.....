@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shapla | My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            background-image: url(WhatsApp\ Image\ 2026-11-30\ at\ 9.54.33\ PM.jpeg);
+            color: #353039;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        header {
+            width: 100%;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #f3dce5;
+            padding: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            color: white;
+            letter-spacing: 3px;
+        }
+
+        .flower {
+            width: 38px;
+            height: 38px;
+        }
+
+        /* Main Section */
+        .container {
+            flex: 1;
+            width: 90%;
+            max-width: 1000px;
+            margin: 65px auto;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 55px;
+        }
+
+        /* Profile Picture */
+        .profile {
+            width: 280px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 140px 140px 18px 18px;
+            border: 6px solid white;
+            box-shadow: 0 10px 35px #eacbd8;
+            transition: 0.3s ease;
+        }
+
+        .profile:hover {
+            transform: translateY(-5px);
+        }
+
+        /* About Me */
+        .about {
+            max-width: 450px;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            color: #d65b86;
+            margin-bottom: 12px;
+        }
+
+        .about h3 {
+            font-size: 17px;
+            margin-bottom: 12px;
+            font-weight: 500;
+            color: #8d6878;
+        }
+
+        .about p {
+            line-height: 1.9;
+            font-size: 15px;
+            color: black;
+            margin-bottom: 12px;
+        }
+
+        .line {
+            width: 55px;
+            height: 3px;
+            background: #d65b86;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #b17c91;
+            font-size: 13px;
+            border-top: 1px solid #f3dce5;
+        }
+
+        footer span {
+            color: #d65b86;
+            font-weight: bold;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 650px) {
+
+            header {
+                min-height: 85px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+
+            .container {
+                flex-direction: column;
+                text-align: center;
+                margin: 35px auto;
+                gap: 30px;
+            }
+
+            .profile {
+                width: 230px;
+                height: 290px;
+            }
+
+            .about h2 {
+                font-size: 30px;
+            }
+
+            .line {
+                margin: 15px auto;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+
+            <h1>Shapla</h1>
+
+            <!-- Real SVG Flower Icon -->
+            <svg class="flower"
+                 viewBox="0 0 100 100"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <g fill="#e889aa"
+                   stroke="#cf648b"
+                   stroke-width="1.5">
+
+                    <ellipse cx="50" cy="28" rx="11" ry="25"/>
+
+                    <ellipse cx="50" cy="28" rx="11" ry="25"
+                             transform="rotate(60 50 50)"/>
+
+                    <ellipse cx="50" cy="28" rx="11" ry="25"
+                             transform="rotate(120 50 50)"/>
+
+                </g>
+
+                <circle cx="50" cy="50" r="9"
+                        fill="#f6cf76"/>
+
+                <path d="M50 60 Q43 77 25 80 Q42 91 50 70"
+                      fill="#74a98b"/>
+
+            </svg>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Profile Picture -->
+        <img
+            class="profile"
+            src="Mimi.jpeg"
+            alt="My Profile Picture"
+        >
+
+        <!-- About Me -->
+        <section class="about">
+
+            <h2>About Me</h2>
+
+            <div class="line"></div>
+
+            <h3>Hello! Welcome to my little world.</h3>
+
+            <p>
+                Hello! I'm Afia Tabassum Mimi, a student from Bangladesh with big dreams and a passion for learning. I am a friendly, responsible, and motivated person who loves exploring new things, meeting people, and discovering different cultures. Education I completed my SSC in 2026 from Tentulia D.B. High School, Science Group. Currently, I am studying in Class 11 at Rajshahi Cantonment Public School & College. My Interests I enjoy learning languages, drawing, public speaking, teaching children, exploring science and technology, and discovering new cultures. My Skills Leadership and Teamwork Communication and Public Speaking Creative Thinking Teaching and Helping Others German Language (B1 Level) My Dreams One of my biggest dreams is to travel to Germany, experience a new culture, improve my language skills, and gain international experience through the Freiwilligendienst programme. I want to become an independent, confident, and educated person who inspires others and makes a positive difference in society. My Philosophy "Dream big, stay humble, keep learning, and never stop growing." Thank you for visiting my little world! With love
+            </p>
+
+            <p>
+                This is my personal space where I share
+                a little about myself and my thoughts.
+                Keep dreaming and stay positive!
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        Made with love by <span>MIMI</span> ♥️
+    </footer>
+
+</body>
+</html>
